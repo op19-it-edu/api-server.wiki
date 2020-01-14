@@ -1,0 +1,13 @@
+### 構成と役割
+- controller：クライアントからのリクエストをmodelを利用して処理するパッケージ
+  - controller.go：handler関数を定義するファイル
+- db_setup
+  - .env
+  - docker-compose.yml
+- model：ビジネスロジック（主にDB操作）を担当するパッケージ
+  - db.go：共通的なDB操作を定義するファイル
+  - entity.go：テーブル定義のファイル
+  - user.go：usersテーブルへの操作を定義するファイル
+  - etc...：今後、他のテーブルの操作ファイルも増やしていく
+- README.md
+- server.go：サーバーの起動とルーティングを定義するファイル
