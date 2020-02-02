@@ -1,5 +1,7 @@
+下記のファイルをプロジェクトルートに配置する
 
-```json
+config.json
+```json:
 {
     "dbms": "mysql",
     "user": "root",
